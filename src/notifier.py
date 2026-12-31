@@ -1,7 +1,7 @@
 import os
 import requests
 
-def send_notificiations(title, message, url=None):
+def send_notificiation(title, message, url=None):
     topic = os.environ["NTFY_TOPIC"]
     safe_title = title.encode("latin-1", "ignore").decode("latin-1")
     headers = {"Title": safe_title}
